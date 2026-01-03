@@ -34,3 +34,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# environment files (safety)
+.env
+.env.production
+.env.development
+
+# editor / system
+.vscode
+.idea
