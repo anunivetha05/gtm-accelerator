@@ -1,0 +1,56 @@
+{
+  "prompts": [
+    {
+      "id": "linkedin-gtm-default",
+      "name": "LinkedIn GTM – Default",
+      "file": "linkedin_gtm_-_default.md",
+      "doc_type": "gtm",
+      "sub_type": "linkedin"
+    },
+    {
+      "id": "linkedin-gtm-variant-1",
+      "name": "LinkedIn GTM – Variant 1",
+      "file": "linkedin_gtm_-_default_1.md",
+      "doc_type": "gtm",
+      "sub_type": "linkedin"
+    },
+    {
+      "id": "email-gtm-variant-1",
+      "name": "Email GTM – Variant 1",
+      "file": "email_gtm_-_default_1.md",
+      "doc_type": "gtm",
+      "sub_type": "email"
+    },
+    {
+      "id": "functional-readme",
+      "name": "Functional README",
+      "file": "readme.md",
+      "doc_type": "readme"
+    },
+    {
+      "id": "research-doc",
+      "name": "Research & Problem Solving",
+      "file": "research_and_problem_solving.md",
+      "doc_type": "research"
+    },
+    {
+      "id": "product-spec",
+      "name": "Product Specification",
+      "file": "product_specs.md",
+      "doc_type": "product_spec"
+    },
+    {
+      "id": "campaign-gtm-default",
+      "name": "Campaign GTM – Default",
+      "file": "campaign_gtm_-_default.md",
+      "doc_type": "gtm",
+      "sub_type": "campaign"
+    },
+    {
+      "id": "image-generation",
+      "name": "Image Generation",
+      "file": "image_generation.md",
+      "doc_type": "image"
+    }
+  ]
+}

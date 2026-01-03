@@ -1,0 +1,367 @@
+{
+    "designSystem": {
+      "name": "Dark Analytics & Chat Interface Design System",
+      "version": "2.0.0",
+      "theme": "dark",
+      "description": "A comprehensive dark-themed design system combining modern analytics dashboards with a ChatGPT-like chat interface, featuring vibrant accent colors and clean typography",
+      
+      "colorPalette": {
+        "background": {
+          "primary": "#0F172A",
+          "secondary": "#1E293B",
+          "tertiary": "#0A0E27",
+          "card": "rgba(30, 41, 59, 0.8)",
+          "sidebar": "#0F172A",
+          "input": "rgba(30, 41, 59, 0.6)",
+          "hover": "rgba(148, 163, 184, 0.1)",
+          "active": "rgba(20, 184, 166, 0.15)"
+        },
+        "text": {
+          "primary": "#FFFFFF",
+          "secondary": "#E2E8F0",
+          "tertiary": "#94A3B8",
+          "placeholder": "#64748B",
+          "accent": "#14B8A6",
+          "muted": "#64748B"
+        },
+        "border": {
+          "light": "rgba(148, 163, 184, 0.2)",
+          "subtle": "rgba(148, 163, 184, 0.1)",
+          "card": "rgba(255, 255, 255, 0.1)",
+          "input": "rgba(148, 163, 184, 0.3)"
+        },
+        "accent": {
+          "teal": "#14B8A6",
+          "orange": "#F97316",
+          "red": "#EF4444",
+          "pink": "#EC4899",
+          "blue": "#3B82F6",
+          "green": "#10B981",
+          "yellow": "#FBBF24"
+        },
+        "gradients": {
+          "button": "Linear gradient from orange (#F97316) to red (#EF4444)",
+          "background": "Radial or linear gradient from dark blue to purple",
+          "chart": "Gradient from orange to pink/purple",
+          "messageUser": "Linear gradient from #3B82F6 to #2563EB",
+          "messageAssistant": "rgba(30, 41, 59, 0.8)"
+        },
+        "tag": {
+          "background": "rgba(239, 68, 68, 0.2)",
+          "text": "#EF4444",
+          "new": {
+            "background": "rgba(20, 184, 166, 0.2)",
+            "text": "#14B8A6"
+          }
+        }
+      },
+      
+      "typography": {
+        "fontFamily": {
+          "primary": "Sans-serif (System font stack)",
+          "mono": "Monospace for code blocks"
+        },
+        "fontSizes": {
+          "heroTitle": {
+            "size": "48px to 64px",
+            "weight": "700",
+            "lineHeight": "1.2"
+          },
+          "sectionTitle": {
+            "size": "32px to 40px",
+            "weight": "700",
+            "lineHeight": "1.3"
+          },
+          "pageTitle": {
+            "size": "24px to 28px",
+            "weight": "600",
+            "lineHeight": "1.4"
+          },
+          "cardTitle": {
+            "size": "20px to 24px",
+            "weight": "600",
+            "lineHeight": "1.4"
+          },
+          "kpiValue": {
+            "size": "36px to 48px",
+            "weight": "700",
+            "lineHeight": "1.2"
+          },
+          "kpiLabel": {
+            "size": "14px to 16px",
+            "weight": "400",
+            "lineHeight": "1.5"
+          },
+          "body": {
+            "size": "16px",
+            "weight": "400",
+            "lineHeight": "1.6"
+          },
+          "bodySmall": {
+            "size": "14px",
+            "weight": "400",
+            "lineHeight": "1.5"
+          },
+          "navigation": {
+            "size": "14px to 16px",
+            "weight": "500",
+            "lineHeight": "1.5"
+          },
+          "chatMessage": {
+            "size": "15px to 16px",
+            "weight": "400",
+            "lineHeight": "1.6"
+          },
+          "input": {
+            "size": "16px",
+            "weight": "400",
+            "lineHeight": "1.5"
+          },
+          "button": {
+            "size": "16px",
+            "weight": "600",
+            "lineHeight": "1.5"
+          },
+          "tag": {
+            "size": "10px to 12px",
+            "weight": "600",
+            "lineHeight": "1.4"
+          },
+          "timestamp": {
+            "size": "12px",
+            "weight": "400",
+            "lineHeight": "1.4"
+          }
+        },
+        "weights": {
+          "regular": 400,
+          "medium": 500,
+          "semibold": 600,
+          "bold": 700
+        }
+      },
+      
+      "spacing": {
+        "unit": "4px base unit",
+        "scale": {
+          "xs": "4px",
+          "sm": "8px",
+          "md": "16px",
+          "lg": "24px",
+          "xl": "32px",
+          "2xl": "48px",
+          "3xl": "64px",
+          "4xl": "96px"
+        },
+        "container": {
+          "padding": "24px to 32px",
+          "maxWidth": "1280px to 1440px"
+        },
+        "card": {
+          "padding": "24px",
+          "gap": "16px",
+          "margin": "16px"
+        },
+        "section": {
+          "verticalSpacing": "48px to 64px"
+        }
+      },
+      
+      "components": {
+        "navigation": {
+          "height": "64px to 80px",
+          "background": "#0F172A",
+          "padding": "0 32px",
+          "borderBottom": "1px solid rgba(148,163,184,0.1)",
+          "logo": {
+            "size": "32px icon + text",
+            "color": "#14B8A6",
+            "fontSize": "24px to 28px",
+            "fontWeight": "600"
+          },
+          "links": {
+            "spacing": "32px between items",
+            "activeIndicator": "Teal underline or highlight",
+            "hover": "rgba(148, 163, 184, 0.1)",
+            "color": "#E2E8F0",
+            "fontSize": "14px to 16px"
+          }
+        },
+        "sidebar": {
+          "width": "280px to 320px",
+          "background": "#0F172A",
+          "borderRight": "1px solid rgba(148,163,184,0.1)",
+          "padding": "16px",
+          "height": "100vh",
+          "position": "Fixed left"
+        },
+        "chatInterface": {
+          "layout": "Flex column with fixed input at bottom",
+          "background": "#0F172A",
+          "mainContent": {
+            "paddingTop": "80px to 120px",
+            "paddingBottom": "120px to 160px",
+            "horizontalPadding": "24px to 32px",
+            "maxWidth": "768px to 900px",
+            "margin": "0 auto"
+          },
+          "message": {
+            "user": {
+              "background": "Linear gradient from #3B82F6 to #2563EB",
+              "color": "#FFFFFF",
+              "padding": "16px 20px",
+              "borderRadius": "18px to 24px",
+              "maxWidth": "85%",
+              "shadow": "0 2px 8px rgba(59, 130, 246, 0.2)"
+            },
+            "assistant": {
+              "background": "rgba(30, 41, 59, 0.8)",
+              "color": "#FFFFFF",
+              "padding": "16px 20px",
+              "borderRadius": "18px to 24px",
+              "maxWidth": "85%",
+              "border": "1px solid rgba(255,255,255,0.1)",
+              "shadow": "0 2px 8px rgba(0, 0, 0, 0.1)"
+            }
+          },
+          "input": {
+            "container": {
+              "position": "Fixed bottom",
+              "background": "#0F172A",
+              "borderTop": "1px solid rgba(148,163,184,0.1)",
+              "padding": "16px 24px"
+            },
+            "field": {
+              "width": "100%",
+              "minHeight": "52px",
+              "maxHeight": "200px",
+              "background": "rgba(30, 41, 59, 0.6)",
+              "border": "1px solid rgba(148,163,184,0.3)",
+              "borderRadius": "24px to 28px",
+              "padding": "12px 20px",
+              "color": "#FFFFFF",
+              "focusBorder": "#14B8A6"
+            },
+            "button": {
+              "position": "Absolute right",
+              "width": "36px to 40px",
+              "height": "36px to 40px",
+              "borderRadius": "50%",
+              "background": "#14B8A6",
+              "hover": "#0D9488"
+            }
+          }
+        },
+        "kpiCard": {
+          "layout": "Grid of 4-6 cards",
+          "padding": "24px",
+          "borderRadius": "12px to 16px",
+          "background": "rgba(30, 41, 59, 0.8)",
+          "border": "1px solid rgba(255,255,255,0.1)",
+          "shadow": "0 4px 6px rgba(0, 0, 0, 0.3)"
+        },
+        "button": {
+          "primary": {
+            "padding": "12px 32px",
+            "borderRadius": "8px",
+            "background": "Gradient (orange to red)",
+            "color": "White",
+            "fontWeight": "600",
+            "hover": "Slightly brighter"
+          },
+          "secondary": {
+            "padding": "8px 16px",
+            "borderRadius": "6px",
+            "background": "Transparent with border",
+            "color": "White",
+            "border": "1px solid rgba(148,163,184,0.2)"
+          }
+        }
+      },
+      
+      "layout": {
+        "chat": {
+          "structure": "Sidebar (fixed left) + Main content (fluid) + Input (fixed bottom)",
+          "sidebarWidth": "280px to 320px",
+          "mainContentMargin": "280px to 320px left margin"
+        },
+        "dashboard": {
+          "grid": {
+            "kpiCards": "4 columns desktop, 2 tablet, 1 mobile",
+            "charts": "2 columns desktop, 1 tablet/mobile",
+            "gap": "16px to 24px"
+          },
+          "container": {
+            "maxWidth": "1280px to 1440px",
+            "padding": "24px to 32px",
+            "margin": "0 auto"
+          }
+        }
+      },
+      
+      "effects": {
+        "shadows": {
+          "card": "0 4px 6px rgba(0, 0, 0, 0.3)",
+          "button": "0 2px 4px rgba(0, 0, 0, 0.2)",
+          "input": "0 4px 12px rgba(0, 0, 0, 0.15)",
+          "message": "0 2px 8px rgba(0, 0, 0, 0.1)"
+        },
+        "transitions": {
+          "duration": "0.2s to 0.3s",
+          "easing": "ease or ease-in-out",
+          "properties": "color, background, transform, opacity, border-color"
+        },
+        "hover": {
+          "card": "Slight scale (1.02) or brightness increase",
+          "button": "Brightness increase or slight scale (1.05)",
+          "link": "Color change to teal or background hover"
+        },
+        "animations": {
+          "loading": "Pulse or bounce animation",
+          "typing": "Typing indicator with dots",
+          "fadeIn": "Fade in from opacity 0 to 1"
+        }
+      },
+      
+      "responsive": {
+        "breakpoints": {
+          "mobile": "640px",
+          "tablet": "768px",
+          "desktop": "1024px",
+          "large": "1280px"
+        },
+        "adaptations": {
+          "sidebar": {
+            "mobile": "Hidden or drawer",
+            "tablet": "Collapsible",
+            "desktop": "Fixed visible"
+          },
+          "grid": "4 cols → 2 cols → 1 col",
+          "typography": "Scale down font sizes by 10-20%",
+          "spacing": "Reduce padding and margins by 20-30%"
+        }
+      },
+      
+      "designPrinciples": {
+        "contrast": "High contrast between text and background for readability",
+        "hierarchy": "Clear visual hierarchy through size, weight, and color",
+        "consistency": "Consistent spacing, colors, and component styles",
+        "clarity": "Clean, uncluttered layouts with ample spacing",
+        "modernity": "Rounded corners, subtle shadows, smooth transitions",
+        "dataFocus": "Charts and metrics are primary visual elements",
+        "conversationFocus": "Chat interface prioritizes readability and ease of use",
+        "accessibility": "High contrast ratios, readable font sizes, clear interactive states",
+        "minimalism": "Reduce visual clutter, focus on essential elements"
+      },
+      
+      "implementationNotes": {
+        "css": "Use CSS variables for colors, spacing, and typography",
+        "tailwind": "Can be implemented with Tailwind CSS using custom color palette and dark mode",
+        "components": "Component-based architecture for reusability",
+        "animations": "Subtle animations for loading states, typing indicators, and interactions",
+        "performance": "Optimize charts, gradients, and animations for smooth rendering",
+        "darkMode": "All components designed for dark theme with high contrast",
+        "accessibility": "Ensure WCAG AA compliance with contrast ratios and keyboard navigation"
+      }
+    }
+  }
